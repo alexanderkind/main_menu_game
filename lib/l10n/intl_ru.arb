@@ -1,0 +1,34 @@
+{
+  "carStatusTypeName": "{name, select, unloaded{Выгружен} uploaded{Загружен} other{{name}}}",
+  "@carStatusTypeName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "abbreviatedUnitTypeName": "{name, select, kilometers{км.} liters{л.} other{{name}}}",
+  "@abbreviatedUnitTypeName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+
+  "carVehicleMileage": "Пробег",
+  "carFuelAmount": "Количество топлива",
+  "carStatus": "Статус",
+  "carPrice": "Стоимость",
+
+  "homePersonalTransport": "Личный транспорт",
+  "homeNumberOfFreeSlots": "Количество свободных слотов",
+  "homeActionCarManagement": "Управление авто",
+  "homeActionBuySlot": "Купить слот",
+  "homeActionUnloadCar": "Выгрузить Т/С",
+  "homeActionUploadCar": "Загрузить Т/С",
+  "homeActionShowVehicleRegistrationDocument": "Показать ПТС",
+  "homeActionMarkOnMap": "Отметить на карте",
+  "homeActionSellToGovernment": "Продать государству",
+  "homeActionAddToFamily": "Добавить в семью"
+}

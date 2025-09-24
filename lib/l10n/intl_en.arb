@@ -1,0 +1,34 @@
+{
+  "carStatusTypeName": "{name, select, unloaded{Unloaded} uploaded{Uploaded} other{{name}}}",
+  "@carStatusTypeName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "abbreviatedUnitTypeName": "{name, select, kilometers{km.} liters{l.} other{{name}}}",
+  "@abbreviatedUnitTypeName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+
+  "carVehicleMileage": "Vehicle mileage",
+  "carFuelAmount": "Fuel amount",
+  "carStatus": "Status",
+  "carPrice": "Price",
+
+  "homePersonalTransport": "Personal transport",
+  "homeNumberOfFreeSlots": "Number of free slots",
+  "homeActionCarManagement": "Car management",
+  "homeActionBuySlot": "Buy slot",
+  "homeActionUnloadCar": "Unload car",
+  "homeActionUploadCar": "Upload car",
+  "homeActionShowVehicleRegistrationDocument": "Show vehicle registration document",
+  "homeActionMarkOnMap": "Mark on map",
+  "homeActionSellToGovernment": "Sell to government",
+  "homeActionAddToFamily": "Add to family"
+}
