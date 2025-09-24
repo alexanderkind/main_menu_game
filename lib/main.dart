@@ -26,7 +26,7 @@ void main() async {
   /// Режим просмотра
   await SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
 
-  runApp(ProviderScope(child: DevicePreview(enabled: true, builder: (_) => const MyApp())));
+  runApp(ProviderScope(child: DevicePreview(enabled: false, builder: (_) => const MyApp())));
 }
 
 class MyApp extends StatelessWidget {
