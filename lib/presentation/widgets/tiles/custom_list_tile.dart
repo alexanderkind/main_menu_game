@@ -48,14 +48,19 @@ class CustomListTile extends HookWidget {
       },
       width: switch (sizeType) {
         CustomListTileSizeType.m => 250.sMin,
-        CustomListTileSizeType.l => 300.sMin,
+        CustomListTileSizeType.l => 310.sMin,
       },
       decoration: BoxDecoration(
         border: Border.symmetric(
           horizontal: BorderSide(color: Colors.white.withOpacity(.5), width: .4.sMin),
         ),
       ),
-      padding: EdgeInsets.symmetric(horizontal: 16.sMin),
+      padding: EdgeInsets.symmetric(
+        horizontal: switch (sizeType) {
+          CustomListTileSizeType.m => 16.sMin,
+          CustomListTileSizeType.l => 26.sMin,
+        },
+      ),
       child: Row(
         children: [
           Expanded(

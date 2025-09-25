@@ -6,9 +6,8 @@ class ScreenUtil {
 
   static void init({required Size screen, required Size customSize, required double extraScale}) {
     _instance
-      ..sh = screen.height / customSize.height
-      ..sw = screen.width / customSize.width
-      ..extraScale = extraScale;
+      ..sh = screen.height / customSize.height * extraScale
+      ..sw = screen.width / customSize.width * extraScale;
   }
 
   ScreenUtil._();
@@ -17,11 +16,10 @@ class ScreenUtil {
 
   late double sh;
   late double sw;
-  late double extraScale;
 
   double get sMin => min(sh, sw);
 
   double get sMax => max(sh, sw);
 
-  double scaleMin(num v) => v * sMin * extraScale;
+  double scaleMin(num v) => v * sMin;
 }

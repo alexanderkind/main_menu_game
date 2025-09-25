@@ -15,6 +15,8 @@ class HomePage extends HookConsumerWidget {
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
+    MediaQuery.of(context);
+
     useInitState(
       onBuild: () {
         FlutterNativeSplash.remove();
@@ -26,7 +28,7 @@ class HomePage extends HookConsumerWidget {
       endDrawer: HomeEndDrawer(),
       body: Stack(
         children: [
-          Assets.images.garagePlug.image(fit: BoxFit.cover, width: double.infinity),
+          SizedBox.expand(child: Assets.images.garagePlug.image(fit: BoxFit.cover)),
 
           /// Список автомобилей
           HomeListCars(),

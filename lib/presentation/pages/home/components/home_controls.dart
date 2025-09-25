@@ -15,18 +15,17 @@ class HomeControls extends HookConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     final loc = context.loc;
-    final safePadding = MediaQuery.of(context).padding;
-    final onlyRightPadding = EdgeInsets.only(right: safePadding.right + 36.sMin);
+    final onlyRightPadding = EdgeInsets.only(right: 36.sMin);
 
     final (selectedCar, freeSlots) = ref.watch(
       garageServiceProvider.select((value) => (value.value?.selectedCar, value.value?.freeSlots)),
     );
 
     return Positioned(
-      left: safePadding.left + 150.sMin,
-      top: safePadding.top + 16.sMin,
+      left: 150.sMin,
+      top: 16.sMin,
       right: 0,
-      bottom: safePadding.bottom + 16.sMin,
+      bottom: 16.sMin,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.end,
         children: [

@@ -43,9 +43,16 @@ class HomeEndDrawer extends HookConsumerWidget {
           spacing: 12.sMin,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Text(
-              selectedCar?.model.toUpperCase() ?? '-',
-              style: TextStyle(fontSize: 16.sMin, fontWeight: FontWeight.w500, color: Colors.white),
+            Center(
+              child: Text(
+                selectedCar?.model.toUpperCase() ?? '-',
+                style: TextStyle(
+                  fontSize: 16.sMin,
+                  fontWeight: FontWeight.w500,
+                  color: Colors.white,
+                ),
+                textAlign: TextAlign.center,
+              ),
             ),
             CustomButton.transparent(
               iconSvg: Assets.icons.carWhiteTransparent50,
